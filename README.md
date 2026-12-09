@@ -111,6 +111,7 @@
 | [2053-kth-distinct-string-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2278-percentage-of-letter-in-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2278-percentage-of-letter-in-string/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3274-check-if-two-chessboard-squares-have-the-same-color/) | Easy |
