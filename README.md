@@ -13,6 +13,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+| [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1528-shuffle-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1528-shuffle-string/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
@@ -80,6 +81,7 @@
 | [0532-k-diff-pairs-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0852-peak-index-in-a-mountain-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+| [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
@@ -93,6 +95,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0389-find-the-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
+| [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -138,6 +141,7 @@
 | ------- | ------- |
 | [0389-find-the-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0844-backspace-string-compare](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
+| [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1528-shuffle-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1528-shuffle-string/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
@@ -181,6 +185,7 @@
 | ------- | ------- |
 | [0389-find-the-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
+| [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
