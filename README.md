@@ -52,6 +52,7 @@
 | [3838-weighted-word-mapping](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3898-find-the-degree-of-each-vertex](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
+| [4056-number-of-intersecting-interval-pairs-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -79,6 +80,7 @@
 | [2540-minimum-common-value](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2540-minimum-common-value/) | Easy |
 | [2563-count-the-number-of-fair-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 | [3477-fruits-into-baskets-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3477-fruits-into-baskets-ii/) | Easy |
+| [4056-number-of-intersecting-interval-pairs-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -92,6 +94,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [4056-number-of-intersecting-interval-pairs-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -163,6 +166,7 @@
 | ------- | ------- |
 | [3827-count-monobit-integers](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3827-count-monobit-integers/) | Easy |
 | [3833-count-dominant-indices](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3833-count-dominant-indices/) | Easy |
+| [4056-number-of-intersecting-interval-pairs-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
