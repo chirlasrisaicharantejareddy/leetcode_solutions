@@ -39,6 +39,7 @@
 | [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3392-count-subarrays-of-length-three-with-a-condition/) | Easy |
 | [3423-maximum-difference-between-adjacent-elements-in-a-circular-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3423-maximum-difference-between-adjacent-elements-in-a-circular-array/) | Easy |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
+| [3477-fruits-into-baskets-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3512-minimum-operations-to-make-array-sum-divisible-by-k/) | Easy |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3550-smallest-index-with-digit-sum-equal-to-index/) | Easy |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3678-smallest-absent-positive-greater-than-average/) | Easy |
@@ -77,6 +78,7 @@
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2540-minimum-common-value](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2540-minimum-common-value/) | Easy |
 | [2563-count-the-number-of-fair-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
+| [3477-fruits-into-baskets-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -150,6 +152,7 @@
 | [2974-minimum-number-game](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2974-minimum-number-game/) | Easy |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3360-stone-removal-game/) | Easy |
+| [3477-fruits-into-baskets-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
@@ -230,6 +233,7 @@
 ## Ordered Set
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3477-fruits-into-baskets-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
@@ -252,4 +256,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+## Segment Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [3477-fruits-into-baskets-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3477-fruits-into-baskets-ii/) | Easy |
 <!---LeetCode Topics End-->
