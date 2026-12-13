@@ -27,6 +27,7 @@
 | [2256-minimum-average-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2540-minimum-common-value](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2540-minimum-common-value/) | Easy |
+| [2563-count-the-number-of-fair-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 | [2932-maximum-strong-pair-xor-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
 | [2974-minimum-number-game](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2974-minimum-number-game/) | Easy |
 | [3046-split-the-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3046-split-the-array/) | Easy |
@@ -60,6 +61,7 @@
 | [0844-backspace-string-compare](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2540-minimum-common-value](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2540-minimum-common-value/) | Easy |
+| [2563-count-the-number-of-fair-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -74,6 +76,7 @@
 | [2089-find-target-indices-after-sorting-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [2540-minimum-common-value](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2540-minimum-common-value/) | Easy |
+| [2563-count-the-number-of-fair-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -82,6 +85,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2563-count-the-number-of-fair-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 | [2974-minimum-number-game](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2974-minimum-number-game/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
