@@ -47,6 +47,7 @@
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
+| [3745-maximize-expression-of-three-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3833-count-dominant-indices](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3833-count-dominant-indices/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
@@ -92,6 +93,7 @@
 | [2563-count-the-number-of-fair-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
 | [2974-minimum-number-game](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2974-minimum-number-game/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3745-maximize-expression-of-three-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
@@ -164,6 +166,7 @@
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3745-maximize-expression-of-three-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 | [3827-count-monobit-integers](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3827-count-monobit-integers/) | Easy |
 | [3833-count-dominant-indices](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3833-count-dominant-indices/) | Easy |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
@@ -260,6 +263,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
+| [3745-maximize-expression-of-three-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 ## Segment Tree
 | Problem Name | Difficulty |
 | ------- | ------- |
