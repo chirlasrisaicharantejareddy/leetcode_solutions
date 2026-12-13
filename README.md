@@ -87,6 +87,7 @@
 | ------- | ------- |
 | [0633-sum-of-square-numbers](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [1137-n-th-tribonacci-number](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [3099-harshad-number](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3099-harshad-number/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
@@ -117,6 +118,7 @@
 | [0844-backspace-string-compare](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1528-shuffle-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1528-shuffle-string/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1678-goal-parser-interpretation/) | Easy |
+| [1812-determine-color-of-a-chessboard-square](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
