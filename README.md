@@ -9,6 +9,7 @@
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0162-find-peak-element](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0283-move-zeroes](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
@@ -77,6 +78,7 @@
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0154-find-minimum-in-rotated-sorted-array-ii/) | Hard |
 | [0162-find-peak-element](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0633-sum-of-square-numbers](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0633-sum-of-square-numbers/) | Medium |
@@ -242,6 +244,7 @@
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [2256-minimum-average-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
 ## Heap (Priority Queue)
@@ -272,6 +275,7 @@
 ## Sliding Window
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [2932-maximum-strong-pair-xor-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
 ## Greedy
 | Problem Name | Difficulty |
