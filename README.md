@@ -163,6 +163,7 @@
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3274-check-if-two-chessboard-squares-have-the-same-color/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [4106-find-mismatched-segments-between-two-strings](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
