@@ -132,6 +132,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3783-mirror-distance-of-an-integer](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3783-mirror-distance-of-an-integer/) | Easy |
+| [3894-traffic-signal-color](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [3945-digit-frequency-score](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3945-digit-frequency-score/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
@@ -165,6 +166,7 @@
 | [3498-reverse-degree-of-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
+| [3894-traffic-signal-color](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -181,6 +183,7 @@
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
