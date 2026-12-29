@@ -10,6 +10,7 @@
 | [0162-find-peak-element](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [0228-summary-ranges](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0228-summary-ranges/) | Easy |
 | [0283-move-zeroes](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0283-move-zeroes/) | Easy |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0532-k-diff-pairs-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
