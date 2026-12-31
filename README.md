@@ -60,6 +60,7 @@
 | [3838-weighted-word-mapping](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3898-find-the-degree-of-each-vertex](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Two Pointers
@@ -196,6 +197,7 @@
 | [3745-maximize-expression-of-three-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 | [3827-count-monobit-integers](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3827-count-monobit-integers/) | Easy |
 | [3833-count-dominant-indices](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3833-count-dominant-indices/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -219,6 +221,7 @@
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3678-smallest-absent-positive-greater-than-average/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3945-digit-frequency-score](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3945-digit-frequency-score/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Graph Theory
 | Problem Name | Difficulty |
@@ -266,6 +269,7 @@
 | [0209-minimum-size-subarray-sum](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [2256-minimum-average-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2256-minimum-average-difference/) | Medium |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3432-count-partitions-with-even-sum-difference/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -296,6 +300,7 @@
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [2932-maximum-strong-pair-xor-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
+| [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
