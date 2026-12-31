@@ -52,6 +52,7 @@
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3678-smallest-absent-positive-greater-than-average/) | Easy |
 | [3683-earliest-time-to-finish-one-task](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3683-earliest-time-to-finish-one-task/) | Easy |
 | [3688-bitwise-or-of-even-numbers-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3688-bitwise-or-of-even-numbers-in-an-array/) | Easy |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3745-maximize-expression-of-three-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
@@ -222,6 +223,7 @@
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3678-smallest-absent-positive-greater-than-average/) | Easy |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3945-digit-frequency-score](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3945-digit-frequency-score/) | Easy |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
@@ -260,6 +262,7 @@
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [3046-split-the-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3046-split-the-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Database
 | Problem Name | Difficulty |
