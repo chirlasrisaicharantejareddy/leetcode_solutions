@@ -173,6 +173,7 @@
 | [3330-find-the-original-typed-string-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3330-find-the-original-typed-string-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3713-longest-balanced-substring-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3713-longest-balanced-substring-i/) | Medium |
 | [3794-reverse-string-prefix](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3894-traffic-signal-color](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
@@ -198,6 +199,7 @@
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [3713-longest-balanced-substring-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3713-longest-balanced-substring-i/) | Medium |
 | [3745-maximize-expression-of-three-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 | [3827-count-monobit-integers](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3827-count-monobit-integers/) | Easy |
 | [3833-count-dominant-indices](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3833-count-dominant-indices/) | Easy |
@@ -224,6 +226,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3678-smallest-absent-positive-greater-than-average](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3678-smallest-absent-positive-greater-than-average/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
+| [3713-longest-balanced-substring-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3713-longest-balanced-substring-i/) | Medium |
 | [3842-toggle-light-bulbs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3945-digit-frequency-score](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3945-digit-frequency-score/) | Easy |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
@@ -263,6 +266,7 @@
 | [3046-split-the-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3046-split-the-array/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
+| [3713-longest-balanced-substring-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3713-longest-balanced-substring-i/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Database
 | Problem Name | Difficulty |
