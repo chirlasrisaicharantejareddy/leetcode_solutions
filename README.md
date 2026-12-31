@@ -75,6 +75,7 @@
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2540-minimum-common-value](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2540-minimum-common-value/) | Easy |
 | [2563-count-the-number-of-fair-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
+| [3794-reverse-string-prefix](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3794-reverse-string-prefix/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -170,6 +171,7 @@
 | [3330-find-the-original-typed-string-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3330-find-the-original-typed-string-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
+| [3794-reverse-string-prefix](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3894-traffic-signal-color](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
