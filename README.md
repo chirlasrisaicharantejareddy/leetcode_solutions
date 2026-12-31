@@ -60,6 +60,7 @@
 | [3838-weighted-word-mapping](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
 | [3898-find-the-degree-of-each-vertex](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3898-find-the-degree-of-each-vertex/) | Easy |
+| [3912-valid-elements-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3912-valid-elements-in-an-array/) | Easy |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
