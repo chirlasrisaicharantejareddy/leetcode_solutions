@@ -132,6 +132,7 @@
 | [1025-divisor-game](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1025-divisor-game/) | Easy |
 | [1137-n-th-tribonacci-number](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1137-n-th-tribonacci-number/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 | [3099-harshad-number](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3099-harshad-number/) | Easy |
 | [3232-find-if-digit-game-can-be-won](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3232-find-if-digit-game-can-be-won/) | Easy |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
@@ -174,6 +175,7 @@
 | [2053-kth-distinct-string-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2085-count-common-words-with-one-occurrence](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2085-count-common-words-with-one-occurrence/) | Easy |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2114-maximum-number-of-words-found-in-sentences/) | Easy |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 | [2278-percentage-of-letter-in-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2278-percentage-of-letter-in-string/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -320,6 +322,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
+| [2269-find-the-k-beauty-of-a-number](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2269-find-the-k-beauty-of-a-number/) | Easy |
 | [2932-maximum-strong-pair-xor-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2932-maximum-strong-pair-xor-i/) | Easy |
 | [3969-valid-subarrays-with-matching-sum-digits-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3969-valid-subarrays-with-matching-sum-digits-i/) | Medium |
 ## Greedy
