@@ -16,6 +16,7 @@
 | [0532-k-diff-pairs-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0832-flipping-an-image](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0832-flipping-an-image/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
+| [0922-sort-array-by-parity-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1528-shuffle-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1528-shuffle-string/) | Easy |
@@ -75,6 +76,7 @@
 | [0633-sum-of-square-numbers](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0633-sum-of-square-numbers/) | Medium |
 | [0832-flipping-an-image](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0832-flipping-an-image/) | Easy |
 | [0844-backspace-string-compare](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
+| [0922-sort-array-by-parity-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [2540-minimum-common-value](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2540-minimum-common-value/) | Easy |
 | [2563-count-the-number-of-fair-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2563-count-the-number-of-fair-pairs/) | Medium |
@@ -107,6 +109,7 @@
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0378-kth-smallest-element-in-a-sorted-matrix/) | Medium |
 | [0389-find-the-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
+| [0922-sort-array-by-parity-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
