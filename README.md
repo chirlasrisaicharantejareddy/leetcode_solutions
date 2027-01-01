@@ -17,6 +17,7 @@
 | [0832-flipping-an-image](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0832-flipping-an-image/) | Easy |
 | [0852-peak-index-in-a-mountain-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0852-peak-index-in-a-mountain-array/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1528-shuffle-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1528-shuffle-string/) | Easy |
@@ -110,6 +111,7 @@
 | [0389-find-the-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0922-sort-array-by-parity-ii/) | Easy |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
@@ -323,6 +325,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [1005-maximize-sum-of-array-after-k-negations](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3745-maximize-expression-of-three-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
