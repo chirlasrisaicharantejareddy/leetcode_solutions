@@ -123,6 +123,7 @@
 | [3745-maximize-expression-of-three-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3745-maximize-expression-of-three-elements/) | Easy |
 | [3774-absolute-difference-between-maximum-and-minimum-k-elements](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3774-absolute-difference-between-maximum-and-minimum-k-elements/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3913-sort-vowels-by-frequency](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [4056-number-of-intersecting-interval-pairs-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4056-number-of-intersecting-interval-pairs-i/) | Easy |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Math
@@ -188,6 +189,7 @@
 | [3794-reverse-string-prefix](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3838-weighted-word-mapping](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3894-traffic-signal-color](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3894-traffic-signal-color/) | Easy |
+| [3913-sort-vowels-by-frequency](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [4106-find-mismatched-segments-between-two-strings](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4106-find-mismatched-segments-between-two-strings/) | Medium |
 ## Simulation
 | Problem Name | Difficulty |
@@ -280,6 +282,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3712-sum-of-elements-with-frequency-divisible-by-k/) | Easy |
 | [3713-longest-balanced-substring-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3713-longest-balanced-substring-i/) | Medium |
+| [3913-sort-vowels-by-frequency](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3913-sort-vowels-by-frequency/) | Medium |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/4065-rearrange-array-by-removing-distinct-values/) | Easy |
 ## Database
 | Problem Name | Difficulty |
