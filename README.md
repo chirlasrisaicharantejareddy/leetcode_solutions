@@ -165,6 +165,7 @@
 | ------- | ------- |
 | [0389-find-the-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0844-backspace-string-compare](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1528-shuffle-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1528-shuffle-string/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1678-goal-parser-interpretation/) | Easy |
@@ -314,6 +315,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0844-backspace-string-compare](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
