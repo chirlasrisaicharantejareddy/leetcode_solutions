@@ -184,6 +184,7 @@
 | [2278-percentage-of-letter-in-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2278-percentage-of-letter-in-string/) | Easy |
 | [2351-first-letter-to-appear-twice](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2351-first-letter-to-appear-twice/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3274-check-if-two-chessboard-squares-have-the-same-color/) | Easy |
 | [3330-find-the-original-typed-string-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3330-find-the-original-typed-string-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3498-reverse-degree-of-a-string/) | Easy |
@@ -204,6 +205,7 @@
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2022-convert-1d-array-into-2d-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 | [2974-minimum-number-game](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2974-minimum-number-game/) | Easy |
 | [3264-final-array-state-after-k-multiplication-operations-i](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3264-final-array-state-after-k-multiplication-operations-i/) | Easy |
 | [3360-stone-removal-game](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/3360-stone-removal-game/) | Easy |
@@ -322,6 +324,7 @@
 | [1441-build-an-array-with-stack-operations](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1544-make-the-string-great](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
+| [2696-minimum-string-length-after-removing-substrings](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2696-minimum-string-length-after-removing-substrings/) | Easy |
 ## Quicksort
 | Problem Name | Difficulty |
 | ------- | ------- |
