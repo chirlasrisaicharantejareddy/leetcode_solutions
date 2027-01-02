@@ -20,6 +20,7 @@
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1005-maximize-sum-of-array-after-k-negations/) | Easy |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1528-shuffle-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1528-shuffle-string/) | Easy |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1913-maximum-product-difference-between-two-pairs/) | Easy |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
@@ -199,6 +200,7 @@
 | ------- | ------- |
 | [0832-flipping-an-image](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0832-flipping-an-image/) | Easy |
 | [0844-backspace-string-compare](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [2011-final-value-of-variable-after-performing-operations](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2011-final-value-of-variable-after-performing-operations/) | Easy |
 | [2022-convert-1d-array-into-2d-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2022-convert-1d-array-into-2d-array/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
@@ -317,6 +319,7 @@
 | ------- | ------- |
 | [0844-backspace-string-compare](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1441-build-an-array-with-stack-operations](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1544-make-the-string-great](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Quicksort
