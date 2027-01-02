@@ -168,6 +168,7 @@
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1528-shuffle-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1528-shuffle-string/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1678-goal-parser-interpretation/) | Easy |
+| [1796-second-largest-digit-in-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
@@ -225,6 +226,7 @@
 | [0389-find-the-difference](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0389-find-the-difference/) | Easy |
 | [0532-k-diff-pairs-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0532-k-diff-pairs-in-an-array/) | Medium |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
+| [1796-second-largest-digit-in-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1935-maximum-number-of-words-you-can-type](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1935-maximum-number-of-words-you-can-type/) | Easy |
 | [1941-check-if-all-characters-have-equal-number-of-occurrences](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1941-check-if-all-characters-have-equal-number-of-occurrences/) | Easy |
 | [2053-kth-distinct-string-in-an-array](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
