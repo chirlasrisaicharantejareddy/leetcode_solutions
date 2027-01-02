@@ -168,6 +168,7 @@
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
 | [1170-compare-strings-by-frequency-of-the-smallest-character](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1170-compare-strings-by-frequency-of-the-smallest-character/) | Medium |
 | [1528-shuffle-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1528-shuffle-string/) | Easy |
+| [1544-make-the-string-great](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [1678-goal-parser-interpretation](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1678-goal-parser-interpretation/) | Easy |
 | [1796-second-largest-digit-in-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1796-second-largest-digit-in-a-string/) | Easy |
 | [1812-determine-color-of-a-chessboard-square](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1812-determine-color-of-a-chessboard-square/) | Easy |
@@ -316,6 +317,7 @@
 | ------- | ------- |
 | [0844-backspace-string-compare](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/0844-backspace-string-compare/) | Easy |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1047-remove-all-adjacent-duplicates-in-string/) | Easy |
+| [1544-make-the-string-great](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/1544-make-the-string-great/) | Easy |
 | [2390-removing-stars-from-a-string](https://github.com/chirlasrisaicharantejareddy/leetcode_solutions/tree/main/2390-removing-stars-from-a-string/) | Medium |
 ## Quicksort
 | Problem Name | Difficulty |
